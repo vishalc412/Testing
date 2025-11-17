@@ -1,17 +1,1 @@
-# Core dependencies
-requests>=2.31.0
-beautifulsoup4>=4.12.0
 selenium>=4.15.0
-
-# Optional dependencies for enhanced features
-# Uncomment if you want email notifications
-# smtplib (included in Python standard library)
-
-# For Windows desktop notifications
-# win10toast>=0.9; platform_system=="Windows"
-
-# For better HTML parsing (optional)
-lxml>=4.9.0
-
-# For colored console output (optional)
-colorama>=0.4.6
